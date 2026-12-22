@@ -14,3 +14,7 @@ I've contributed merged changes to 18 open-source repositories across developer 
 - <img src="https://github.com/fsspec.png?size=40" width="18" height="18" alt="fsspec logo" /> **[fsspec](https://github.com/fsspec/filesystem_spec)** — Fix for recursive directory copies in the Python filesystem library.
 
 [View merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3APhuocOng+-user%3APhuocOng&type=pullrequests)
+
+### GitHub Stats
+
+<img src="./profile/stats.svg" alt="PeterOng's GitHub stats and rank" />

@@ -13,7 +13,7 @@ I've contributed merged changes to 18 open-source repositories across developer 
 - <img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/dex/icon/color/dex-icon-color.svg" width="18" height="18" alt="Dex logo" /> **[Dex](https://github.com/dexidp/dex)** — Refactor of OAuth device-flow token responses.
 - <img src="https://github.com/fsspec.png?size=40" width="18" height="18" alt="fsspec logo" /> **[fsspec](https://github.com/fsspec/filesystem_spec)** — Fix for recursive directory copies in the Python filesystem library.
 
-[View merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3APhuocOng+-user%3APhuocOng&type=pullrequests)
+See my merged commits: [SQLGlot](https://github.com/tobymao/sqlglot/commits?author=PhuocOng) · [Argo CD](https://github.com/argoproj/argo-cd/commits?author=PhuocOng) · [Argo Helm](https://github.com/argoproj/argo-helm/commits?author=PhuocOng) · [Supabase .NET](https://github.com/supabase/supabase-csharp/commits?author=PhuocOng) · [Prometheus Operator](https://github.com/prometheus-operator/prometheus-operator/commits?author=PhuocOng) · [Dex](https://github.com/dexidp/dex/commits?author=PhuocOng)
 
 ### GitHub Stats
 

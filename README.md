@@ -3,11 +3,11 @@ Computer Science @ DePauw University
 
 ### Open Source
 
-I've contributed to open-source projects across developer tools, cloud infrastructure, and backend systems:
+I've contributed merged changes to 18 open-source repositories across developer tools, cloud infrastructure, and backend systems:
 
 - <img src="https://raw.githubusercontent.com/tobymao/sqlglot/main/sqlglot.png" height="18" alt="SQLGlot logo" /> **[SQLGlot](https://github.com/tobymao/sqlglot)** — Fixes for SQL dialect behavior and date calculations.
-- <img src="https://cdn.simpleicons.org/argo/EF7B4D" width="18" height="18" alt="Argo logo" /> **[Argo](https://github.com/argoproj)** — Fixes across Argo CD, Argo Events, Helm charts, and the Hera Python SDK.
-- <img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="18" height="18" alt="Supabase logo" /> **[Supabase](https://github.com/supabase)** — Fixes for the .NET client, server-side cookies, and CORS, plus a retry option for the Python client.
+- <img src="https://cdn.simpleicons.org/argo/EF7B4D" width="18" height="18" alt="Argo logo" /> **[Argo](https://github.com/argoproj)** — Contributions to [Argo CD](https://github.com/argoproj/argo-cd), [Argo Events](https://github.com/argoproj/argo-events), [Argo Helm charts](https://github.com/argoproj/argo-helm), [Notifications Engine](https://github.com/argoproj/notifications-engine), [Hera](https://github.com/argoproj-labs/hera), [Argo CD Operator](https://github.com/argoproj-labs/argocd-operator), [Argo CD Terraform provider](https://github.com/argoproj-labs/terraform-provider-argocd), and the [Argo Rollouts Gateway API plugin](https://github.com/argoproj-labs/rollouts-plugin-trafficrouter-gatewayapi).
+- <img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="18" height="18" alt="Supabase logo" /> **[Supabase](https://github.com/supabase)** — Contributions to the [.NET client](https://github.com/supabase/supabase-csharp), [Python client](https://github.com/supabase/supabase-py), [SSR library](https://github.com/supabase/ssr), [server utilities](https://github.com/supabase/server), and [TanStack DB integration](https://github.com/supabase/tanstack-db).
 - <img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/icon/color/prometheus-icon-color.svg" width="18" height="18" alt="Prometheus logo" /> **[Prometheus Operator](https://github.com/prometheus-operator/prometheus-operator)** — Fix for status reporting while a StatefulSet is being deleted.
 - <img src="https://github.com/opencost.png?size=40" width="18" height="18" alt="OpenCost logo" /> **[OpenCost](https://github.com/opencost/opencost)** — Fix for Google Cloud cost queries on BigQuery views.
 - <img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/dex/icon/color/dex-icon-color.svg" width="18" height="18" alt="Dex logo" /> **[Dex](https://github.com/dexidp/dex)** — Refactor of OAuth device-flow token responses.
